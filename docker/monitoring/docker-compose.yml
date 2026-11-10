@@ -24,7 +24,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana-oss
+    image: grafana/grafana
     restart: unless-stopped
     environment:
       VIRTUAL_HOST: "grafana.clover.local"
